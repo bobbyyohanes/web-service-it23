@@ -1,0 +1,1 @@
+#aturan menjalankan aplikasi
